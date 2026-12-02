@@ -1,0 +1,236 @@
+[
+  {
+    "name": "流线渐变",
+    "design": {
+      "version": 2,
+      "controllers": [
+        {
+          "id": "flow",
+          "kind": "curve",
+          "target": 1.5,
+          "radius": 45,
+          "nodes": [
+            {
+              "x": 0.02,
+              "y": 0.24
+            },
+            {
+              "x": 0.38,
+              "y": 0.4
+            },
+            {
+              "x": 0.57,
+              "y": 0.79
+            },
+            {
+              "x": 0.94,
+              "y": 0.9
+            }
+          ]
+        }
+      ],
+      "color": "#F7BB3B",
+      "width": 180,
+      "height": 180,
+      "margin": 0.5,
+      "pitch": 10,
+      "min": 8,
+      "max": 8,
+      "web": 1,
+      "layout": "stagger",
+      "a": {
+        "x": 0.15,
+        "y": 0.73
+      },
+      "b": {
+        "x": 0.85,
+        "y": 0.27
+      },
+      "last": [
+        {
+          "x": 0.15,
+          "y": 0.73
+        },
+        {
+          "x": 0.85,
+          "y": 0.27
+        }
+      ]
+    },
+    "id": "fixture-0"
+  },
+  {
+    "name": "中心聚焦",
+    "design": {
+      "version": 2,
+      "controllers": [
+        {
+          "id": "focus",
+          "kind": "point",
+          "nodes": [
+            {
+              "x": 0.5,
+              "y": 0.5
+            }
+          ],
+          "radius": 88,
+          "target": 7
+        }
+      ],
+      "color": "#F27E72",
+      "width": 160,
+      "height": 160,
+      "margin": 1,
+      "pitch": 8,
+      "min": 2,
+      "max": 2,
+      "web": 1,
+      "layout": "stagger",
+      "a": {
+        "x": 0.15,
+        "y": 0.73
+      },
+      "b": {
+        "x": 0.85,
+        "y": 0.27
+      },
+      "last": [
+        {
+          "x": 0.15,
+          "y": 0.73
+        },
+        {
+          "x": 0.85,
+          "y": 0.27
+        }
+      ]
+    },
+    "id": "fixture-1"
+  },
+  {
+    "name": "线性梯度",
+    "design": {
+      "version": 2,
+      "controllers": [],
+      "color": "#B7A1F4",
+      "width": 200,
+      "height": 120,
+      "margin": 1,
+      "pitch": 8,
+      "min": 2,
+      "max": 6,
+      "web": 1,
+      "layout": "square",
+      "a": {
+        "x": 0.15,
+        "y": 0.73
+      },
+      "b": {
+        "x": 0.85,
+        "y": 0.27
+      },
+      "last": [
+        {
+          "x": 0.15,
+          "y": 0.73
+        },
+        {
+          "x": 0.85,
+          "y": 0.27
+        }
+      ]
+    },
+    "id": "fixture-2"
+  },
+  {
+    "name": "六角折纹",
+    "design": {
+      "version": 2,
+      "controllers": [],
+      "color": "#43E4D5",
+      "width": 150,
+      "height": 150,
+      "margin": 1,
+      "pitch": 9.5,
+      "min": 8,
+      "max": 8,
+      "web": 0.6,
+      "layout": "stagger",
+      "a": {
+        "x": 0.5,
+        "y": 0.15
+      },
+      "b": {
+        "x": 0.5,
+        "y": 0.85
+      },
+      "last": [
+        {
+          "x": 0.15,
+          "y": 0.73
+        },
+        {
+          "x": 0.85,
+          "y": 0.27
+        }
+      ],
+      "morph": {
+        "base": {
+          "kind": "hex"
+        },
+        "target": {
+          "kind": "chevron"
+        },
+        "mode": "gradient",
+        "mix": 1
+      }
+    },
+    "id": "fixture-3"
+  },
+  {
+    "name": "六角网格 30 × 36",
+    "design": {
+      "version": 2,
+      "controllers": [],
+      "color": "#F7BB3B",
+      "width": 240,
+      "height": 180,
+      "margin": 1,
+      "pitch": 30,
+      "min": 12,
+      "max": 12,
+      "web": 1,
+      "layout": "stagger",
+      "a": {
+        "x": 0.15,
+        "y": 0.73
+      },
+      "b": {
+        "x": 0.85,
+        "y": 0.27
+      },
+      "last": [
+        {
+          "x": 0.15,
+          "y": 0.73
+        },
+        {
+          "x": 0.85,
+          "y": 0.27
+        }
+      ],
+      "rowPitch": 36,
+      "morph": {
+        "base": {
+          "kind": "triangle"
+        },
+        "target": {
+          "kind": "triangle"
+        },
+        "mode": "base",
+        "mix": 1
+      }
+    },
+    "id": "fixture-4"
+  }
+]

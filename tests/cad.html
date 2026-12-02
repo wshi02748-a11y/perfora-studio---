@@ -1,0 +1,41 @@
+<!doctype html>
+<html>
+  <head>
+    <meta charset="utf-8" />
+    <title>Independent DXF viewer test</title>
+  </head>
+  <body>
+    <div id="cad" style="width: 900px; height: 560px"></div>
+    <script type="module">
+      import { DxfViewer } from "dxf-viewer";
+      window.inspectDrawing = async (text) => {
+        const el = document.querySelector("#cad");
+        const viewer = new DxfViewer(el, {
+          autoResize: true,
+          retainParsedDxf: true,
+          preserveDrawingBuffer: true,
+        });
+        const url = URL.createObjectURL(new Blob([text]));
+        try {
+          await viewer.Load({ url });
+          return {
+            bounds: viewer.GetBounds(),
+            layers: viewer.GetLayers(true).map((l) => l.name),
+            entities: viewer
+              .GetDxf()
+              .entities.map((e) => ({
+                type: e.type,
+                layer: e.layer,
+                center: e.center,
+                radius: e.radius,
+                vertices: e.vertices,
+              })),
+            units: viewer.GetDxf().header.$INSUNITS,
+          };
+        } finally {
+          URL.revokeObjectURL(url);
+        }
+      };
+    </script>
+  </body>
+</html>

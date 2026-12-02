@@ -1,0 +1,29 @@
+{
+  "name": "perfora-studio",
+  "version": "2.6.1",
+  "description": "离线参数化渐变孔板编辑器",
+  "scripts": {
+    "test": "node --experimental-strip-types --test tests/geometry.test.mjs",
+    "dev": "vite --host 127.0.0.1",
+    "build": "tsc --noEmit && vite build && node pack.mjs",
+    "test:browser": "node tests/browser.mjs"
+  },
+  "keywords": [],
+  "author": "sharwe",
+  "license": "ISC",
+  "type": "module",
+  "dependencies": {
+    "dxf-writer": "^1.18.4",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.65.1",
+    "@types/react": "^19.3.1",
+    "@types/react-dom": "^19.3.0",
+    "dxf-parser": "^1.1.2",
+    "dxf-viewer": "^1.0.51",
+    "typescript": "^5.9.3",
+    "vite": "^7.3.8"
+  }
+}
