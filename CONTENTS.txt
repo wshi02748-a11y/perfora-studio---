@@ -1,0 +1,11 @@
+孔序 Perfora Studio 2.12.0 · GitHub 上传包
+
+repository/       上传到 GitHub 仓库根目录的源码
+release-assets/   创建 v2.12.0 Release 时上传的附件
+GITHUB-RELEASE-BODY.md  可复制到 Release 描述的中文文案
+DEMO-INTRO.md     产品演示简介、旁白和视频文案
+README-START-HERE.md    上传顺序与检查清单
+
+生成日期：2026-12-04（北京时间）
+许可证：ISC
+哈希算法：SHA-256
