@@ -1,0 +1,5 @@
+20f0f9af60847e2e35b13bd71f4a535f20ba8922f55613fd3d6f0310f624385c  PerforaStudio-2.12.0-win-x64.exe
+4c35487522d2a53dd27e46f3b51f5ad1446a9dabebaa42ec36f42a296435208e  Perfora-2.12.0.html
+99938ff6fc6b0bffc2ad0f7498764d916e0db5249fe0d0f49304fafdbab6092b  PerforaStudio-2.12.0-release.zip
+ba964fa04f13a98bbf448713dcff69390faf892e23fc24a6beb0803d3a7e6851  PerforaStudio-2.12.0-sharwe-source.zip
+5c6c60343f91e3d1698ef5eae924aa9c7aa38ae1b85030453a33bc8d2f3e5dbb  Perfora-circular-rosette-pattern.png
